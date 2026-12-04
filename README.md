@@ -8,5 +8,5 @@ Ansai builds infrastructure for the agent-native economy in Africa: verified ide
 
 ---
 
-![GitHub stats — full data, public and private work counted](https://stats.ansaitechnologies.co.ke/api/card.svg)
+![GitHub stats — full data, public and private work counted](https://stats.ansaitechnologies.co.ke/api/card.svg?v=2026)
 
